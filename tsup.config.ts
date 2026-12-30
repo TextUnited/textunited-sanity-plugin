@@ -10,7 +10,7 @@ export default defineConfig({
     'server/index': 'src/server/index.ts',
     'next/index': 'src/next/index.ts',
   },
-  format: ['esm', 'cjs'],
+  format: ['esm'],
   dts: true,
   sourcemap: true,
   clean: true,

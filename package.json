@@ -23,25 +23,22 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "type": "module",
   "sideEffects": false,
   "exports": {
     "./studio": {
       "types": "./dist/studio/index.d.ts",
-      "import": "./dist/studio/index.js",
-      "require": "./dist/studio/index.cjs"
+      "default": "./dist/studio/index.js"
     },
     "./server": {
       "types": "./dist/server/index.d.ts",
-      "import": "./dist/server/index.js",
-      "require": "./dist/server/index.cjs"
+      "default": "./dist/server/index.js"
     },
     "./next": {
       "types": "./dist/next/index.d.ts",
-      "import": "./dist/next/index.js",
-      "require": "./dist/next/index.cjs"
+      "default": "./dist/next/index.js"
     },
     "./package.json": "./package.json"
   },
@@ -57,19 +54,15 @@
     "test:watch": "vitest",
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
+  "dependencies": {
+    "@sanity/icons": "^3.8.0",
+    "@sanity/ui": "^3.5.5"
+  },
   "peerDependencies": {
-    "@sanity/icons": "^2 || ^3",
-    "@sanity/ui": "^2 || ^3",
-    "react": "^18 || ^19",
-    "sanity": "^3.40.0 || ^4 || ^5"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "peerDependenciesMeta": {
-    "@sanity/icons": {
-      "optional": true
-    },
-    "@sanity/ui": {
-      "optional": true
-    },
     "react": {
       "optional": true
     },
@@ -78,12 +71,10 @@
     }
   },
   "devDependencies": {
-    "@sanity/icons": "^3.8.0",
-    "@sanity/ui": "^3.5.5",
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
-    "react": "^19.1.0",
-    "sanity": "^5.31.2",
+    "react": "^19.3.1",
+    "sanity": "^7.1.0",
     "tsup": "^8.5.0",
     "typescript": "5.9.3",
     "vitest": "^3.2.4"

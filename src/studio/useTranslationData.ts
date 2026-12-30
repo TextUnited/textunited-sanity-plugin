@@ -1,5 +1,6 @@
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react'
-import {useClient, useEditState} from 'sanity'
+import {useClient} from 'sanity'
+import {useEditState} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import {getDocumentTypeConfig} from '../core/config'
 import {extractTranslationUnits, type TranslationUnit} from '../core/document/extract'
