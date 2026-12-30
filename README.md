@@ -17,7 +17,7 @@ Published on npm as `@textunited/sanity-plugin` (first release 0.1.0). Changes a
 [CHANGELOG.md](https://github.com/TextUnited/textunited-sanity-plugin/blob/main/CHANGELOG.md).
 
 Done:
-- package layout, build (ESM + CJS + types), tests
+- package layout, build (ESM + types), tests
 - TextUnited Segments API client (personal access token or company id + API key)
 - stable identifiers link a Sanity document to its TextUnited projects and derive segment ids
   from the path to each text. A document starts with one project; languages added later are

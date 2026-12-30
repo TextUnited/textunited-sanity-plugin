@@ -31,9 +31,9 @@ creates the project. Every later request adds only the new and changed texts to 
 
 | | |
 |---|---|
-| Sanity Studio | v3.40 or later, v4 or v5 |
+| Sanity Studio | v6.27 or later, or v7 |
 | Localization in Sanity | one of Sanity's two localization plugins, see the next section |
-| A website or server for the server part | Next.js (App Router) is supported directly. Any runtime with web `Request`/`Response` works too (Node 20+, Bun, Deno, Remix, Hono). |
+| A website or server for the server part | Next.js (App Router) is supported directly. Any runtime with web `Request`/`Response` works too (Node 22.12+, Bun, Deno, Remix, Hono). |
 | A public HTTPS address of that website | TextUnited sends its notifications there, e.g. `https://www.example.com` |
 | A TextUnited account | with the target languages you want to order |
 
